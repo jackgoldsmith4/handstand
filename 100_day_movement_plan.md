@@ -1,117 +1,95 @@
-# 100-Day Movement Plan
+# 100-Day Movement Plan: Pancake, Hangs and Mobility
 
-**Goal:** Loose, strong shoulders and open, controlled hips and legs — plus real bodyweight strength (push-ups, pull-ups, hangs, squats) and a few "yogi" party tricks (crow pose, bridge/wheel pose, pistol squat, standing splits) by Day 100.
-**Equipment:** A pull-up bar (doorframe bar is fine), a wall, and floor space. Nothing else.
-**Daily time:** 10–15 minutes, every day.
-**Non-negotiable:** Every single day — training or rest — includes shoulder/posture work, hip mobility, and leg/hamstring flexibility.
-**Starting point:** You can already do push-ups, pull-ups, and crow pose — the plan starts where you are and adds reps, sets, and hold time as the days go on, rather than starting from beginner regressions.
+> The app generates this plan in `app/src/data/workoutData.ts`. The previous plan is archived at `/archive/movement-program-v1/`.
 
----
+**Goals by Day 100**
+1. **Pancake.** A seated straddle with your chest close to the floor.
+2. **A 3-minute dead hang and 4 × 8 pull-ups.**
+3. **Looser hips, hamstrings and lateral hip/IT-band area**, aimed at the knee pain that comes from sitting at a desk.
 
-## Core Principles
-
-1. **A small set of exercises, done consistently, beats a large set done once.** The entire program is built from twelve exercises. Nothing rotates in for variety's sake — the same movement just gets more reps or more seconds as the days go on.
-2. **Mobility is trained daily; strength is trained in rotation.** Shoulders, hips, and legs get touched every day. Push, pull, legs, and skill work rotate through the week so each pattern gets real recovery between sessions.
-3. **Only introduce a new movement where the old one genuinely can't be done yet.** Pistol squat and wheel pose are the exceptions — they use the same exercise slot across all 100 days, but the detail text underneath walks it from a regression to the real thing.
-4. **Progress is measured in seconds and reps, retested on milestone days.** There are exactly three progression steps in the whole program — one per phase.
-5. **Rest days are still mobility days.** Same three daily pillars, held gently, nothing else.
+**Format:** the same routine every morning in the same order, about 13 minutes on Day 1 rising to about 18 by Day 100. There are no milestone days, rest days or rotating weekly schedule. The numbers go up a little at a time.
 
 ---
 
-## The Twelve Exercises
+## What changed from the previous plan
 
-| Exercise | Role |
+| Previous plan | This plan |
 |---|---|
-| Doorway pec stretch | Daily shoulder / posture |
-| 90/90 hip switch | Daily hip mobility |
-| Standing forward fold | Daily leg / hamstring flexibility |
-| Deep squat hold | Hip + ankle mobility, a resting position |
-| Push-ups | Push strength |
-| Pull-ups | Pull strength |
-| Dead hang | Grip / shoulder, held for time |
-| Pistol squat | Leg strength skill (regresses to bodyweight squat → assisted pistol early on) |
-| Bridge pose (wheel) | Backbend / posture skill (regresses to glute bridge → single-leg glute bridge early on) |
-| Crow pose | Arm-balance skill, held for time |
-| Straddle stretch | Inner-thigh / hamstring flexibility |
-| Standing split | Hamstring flexibility + balance |
-
-Every one of these is reused many times across the 100 days. None are one-off.
+| 12 exercises spread over a 7-day rotation | 13 exercises, all done every day |
+| Push, pull and legs on separate days | Everything every day, with strength sets kept well short of failure |
+| 3 phases with step-ups and 6 milestone/test days | Smooth daily progression, no tests |
+| Weekly rest day | No rest day. A built-in rule lets you scale back when sore |
+| Goals: crow, wheel, pistol, standing split | Goals: pancake, long hangs and pull-ups, hip/hamstring mobility |
+| Crow, wheel, pistol, standing split, pec stretch | Dropped (or archived, like the handstand plan) |
 
 ---
 
-## Weekly Rhythm
+## The daily routine (in this order)
 
-A repeating 7-day cycle — same weekday, same flavor of session, every week. Every training day includes the doorway pec stretch, the 90/90 hip switch, and the standing forward fold, plus that day's focus:
+### Block 1: Pancake (~5–6 min)
+Your chosen five exercises, done in this order. Together they load the hamstrings, adductors and hips, the three things that limit a pancake.
 
-| Day of cycle | Focus | Exercises |
-|---|---|---|
-| 1 | Push | + Push-ups |
-| 2 | Pull + hang time | + Pull-ups, Dead hang |
-| 3 | Legs + backbend | + Pistol squat, Bridge pose (wheel) |
-| 4 | Skill | + Crow pose |
-| 5 | Full-body strength | + Push-ups, Pull-ups |
-| 6 | Deep flexibility | Doorway pec stretch, 90/90 hip switch, + Deep squat hold, Straddle stretch, Standing split |
-| 7 | Rest / recovery | Doorway pec stretch, 90/90 hip switch, Standing forward fold, Deep squat hold — all gentle, ~5 minutes |
-
-Days 1–100 map onto this cycle continuously (Day 7, 14, 21 … 98 are recovery days), except for six milestone/test days that override the normal pattern — see below.
-
----
-
-## Phases & Progression
-
-Three phases, matching the app's phase indicator. Numbers step up once at each phase boundary — that's the entire progression system.
-
-| Phase | Days | Theme |
-|---|---|---|
-| 1 | 1–33 | **Open & Activate** — daily mobility baseline established; push-ups, pull-ups, dead hangs, and crow pose at a sustainable volume; pistol squat and wheel pose start at their regressions. |
-| 2 | 34–67 | **Build Strength Through Range** — reps and hold times step up; pistol squat moves to assisted, wheel pose moves to single-leg bridge. |
-| 3 | 68–100 | **Integrate & Flow** — heaviest volume and longest holds; pistol squat and wheel pose attempted for real. |
-
-| | Phase 1 | Phase 2 | Phase 3 |
+| # | Exercise | Day 1 → Day 100 | Cue |
 |---|---|---|---|
-| Shoulder / hip / leg stretch holds | 30s | 45s | 60s |
-| Deep squat hold | 30s | 45s | 60s |
-| Straddle / standing split holds | 40s | 55s | 75s |
-| Dead hang | 3 × 20s | 3 × 35s | 3 × 50s |
-| Push-ups | 3 × 12 | 3 × 16 | 3 × 20 |
-| Pull-ups | 3 × 5 | 4 × 6 | 5 × 8 |
-| Crow pose hold | 3 × 15s | 3 × 20s | 3 × 25s+ |
-| Pistol squat | Bodyweight squat, 3 × 15 | Assisted pistol squat, 3 × 5/leg | Pistol squat, 3 × 5/leg, best effort |
-| Bridge pose (wheel) | Glute bridge, 3 × 15 | Single-leg glute bridge, 3 × 8/leg | Wheel pose, 3 × best hold |
+| 1 | Standing good morning | 2 × 8 → 2 × 15 | Feet hip-width or wider, knees soft, hands behind your head. Hinge with a flat back until you feel your hamstrings, then stand up. |
+| 2 | Jefferson curl | 2 × 5 → 2 × 8, slow | Stand on a step or box. Roll down one vertebra at a time, chin first, then roll back up. Bodyweight for Days 1–33, then hold a light weight (a water bottle or a backpack). Go slowly and never add weight fast. |
+| 3 | Butterfly pose | 45s → 90s | Soles together, heels close, fold forward from the hips. Later, rest your forearms or a backpack on your thighs (the "weighted butterfly"). |
+| 4 | Cossack squat | 2 × 4 → 2 × 8 per side | Shift side to side in a wide stance, with the straight leg's toes pointing up. Hold something for balance at first. |
+| 5 | Standing straddle | 45s → 90s | Feet very wide, fold forward with a flat back. **Days 1–33:** hands on the floor or a block. **Days 34–67:** elbows toward the floor. **Days 68–100:** head toward the floor. Every ~2 weeks, widen your stance a little. |
+
+### Block 2: Bar (~4–6 min)
+Long hangs and pull-ups. No skill work.
+
+| # | Exercise | Day 1 → Day 100 | Notes |
+|---|---|---|---|
+| 6 | Dead hang | 1 × 40s → 1 × 3:00 | One continuous hang, about +10s a week. If you miss the target, hang again after a short rest until you've done the target time in total. Shoulders relaxed, then actively pulled down for the last 10s. Chalk helps once you pass 90s. |
+| 7 | Pull-ups | 3 × 4 → 4 × 8 | **Always stop 2 reps short of failure.** That keeps daily training sustainable (the "grease the groove" principle). The 4th set starts around Day 50. |
+
+### Block 3: Push (~1 min)
+| # | Exercise | Day 1 → Day 100 |
+|---|---|---|
+| 8 | Push-ups | 2 × 10 → 2 × 25, stop 2 reps short of failure |
+
+### Block 4: Hip, hamstring and IT-band mobility (~3 min)
+| # | Exercise | Day 1 → Day 100 | Why |
+|---|---|---|---|
+| 9 | Couch stretch (hip flexor/quad) | 30s → 45s per side | Sitting shortens hip flexors and quads, both of which pull on the knee |
+| 10 | Pigeon or figure-4 | 30s → 45s per side | Glutes and TFL, the muscle above the IT band. The band itself barely stretches. Loosening the muscles that tension it is what helps. |
+| 11 | Deep squat hold | 30s → 60s | Hips, ankles and knees through full range. A good counter to sitting. |
+
+(Hamstrings and adductors are already covered in Block 1.)
+
+### Block 5: Core (~2 min), always last
+| # | Exercise | Day 1 → Day 100 | Why |
+|---|---|---|---|
+| 12 | Hollow body hold | 20s → 45s | Trunk strength for pull-ups and the pancake fold |
+| 13 | Side plank with top-leg raise | 20s → 45s per side | Strengthens the glute med (hip abductor). Strengthening it is the best-supported treatment for IT-band knee pain. |
+
+### Rule for bad days
+If you're sore or short on time, do every exercise at **half** the number. Don't skip it. The habit matters more than the volume on any single day.
 
 ---
 
-## Milestone / Test Days
+## Principles behind the design (from the research)
 
-Six days replace the normal rotation with a short battery of tests — no pass/fail, just a checkpoint you can compare against later:
+1. **Frequency drives flexibility.** Long-term reviews find that stretching ≥5 days/week improves range of motion, and weekly frequency is associated with larger gains. Daily is the right call.
+2. **Static stretching works best for long-term range.** In long-term comparisons, static protocols beat ballistic and PNF ones. So the pancake block is built on holds (butterfly, standing straddle) rather than bouncing.
+3. **Flexibility needs strength at the end of the range.** Pancake coaches stress that adductors and hip flexors are weak in the stretched position. So the pancake block pairs passive holds with active work (good mornings, Jefferson curls, Cossack squats), and the core block adds compression.
+4. **Daily strength means submaximal sets.** Training pull-ups and push-ups every day only works if you stay well short of failure. The plan uses about 50–70% effort and adds reps slowly.
+5. **For IT-band knee pain, strengthen and stretch together.** The evidence leans toward hip-abductor strengthening, with the best results from combining it with stretching. Most studies are in runners, so applying them to desk-related pain is a reasonable extrapolation, not proven. If the knee pain persists or gets sharper, see a physio.
+6. **Hang time grows slowly.** Grip endurance and the connective tissue in the hands and elbows adapt more slowly than muscle. That's why the hang adds about 10s a week, not a lot at once. Back off if your elbows or forearms start to ache.
+7. **Long stretches can briefly reduce strength.** That's a small cost here. If pull-ups ever feel flat, swap Blocks 1 and 2.
 
-| Day | Checkpoint |
-|---|---|
-| 15 | Foundation Check — deep squat hold, dead hang, pull-up max reps, push-up max reps |
-| 33 | Phase 1 Complete — retest all four against Phase 2 targets |
-| 50 | Midpoint Check — pull-up max reps, assisted pistol squat, crow pose hold |
-| 67 | Phase 2 Complete — pull-up max reps, pistol squat attempt, crow pose hold, wheel pose attempt |
-| 85 | Late Check — pull-up max reps, pistol squat best effort, standing split reach, crow hold |
-| 100 | Capstone — everything at once: deep squat hold, dead hang, pull-ups, push-ups, pistol squat, crow pose, wheel pose, forward fold |
-
----
-
-## Exercise Glossary (cues)
-
-- **Doorway pec stretch** — forearm on a doorframe at shoulder height, step through until you feel a stretch across the chest and front of the shoulder.
-- **90/90 hip switch** — sit with front leg bent 90° in front, back leg bent 90° to the side; rotate between both sides without using your hands.
-- **Standing forward fold** — hinge at the hips, let the torso hang, knees soft, neck relaxed.
-- **Deep squat hold** — feet flat, heels down, sit as low as your ankles allow, hold. If heels lift, place something thin under them until ankle mobility improves.
-- **Dead hang** — full arm extension from the bar, shoulder blades relaxed then actively pulled down and back.
-- **Pistol squat** — single-leg squat, other leg extended in front, arms forward for counterbalance. Early on, this slot is a plain bodyweight squat or a support-assisted single-leg squat instead.
-- **Bridge pose (wheel)** — from your back, hands by your ears fingers pointing toward shoulders, feet flat near your hips, press up through hands and feet. Early on, this slot is a glute bridge instead.
-- **Crow pose** — squat, hands flat on the floor shoulder-width apart, knees resting on the backs of the upper arms, lean weight forward off the feet.
-- **Straddle stretch** — seated, legs wide, hinge forward from the hips with a flat back.
-- **Standing split** — hinge forward from the hips, one leg lifts straight behind you as high as balance allows, hands can rest on the floor or blocks.
+### Sources
+- Long-term stretching review, typology and frequency: https://pubmed.ncbi.nlm.nih.gov/29506306/
+- Stretching and strength, 2025 review: https://link.springer.com/article/10.1186/s40798-025-00925-7
+- Hamstring hold-relax, acute effect: https://pmc.ncbi.nlm.nih.gov/articles/PMC155401
+- Grease the groove principles: https://breakingmuscle.com/grease-the-groove-training/ and https://life.spartan.com/post/pavel-tsatsouline
+- Dead hang progressions: https://mtntactical.com/research/mini-study-two-progression-methods-improve-max-dead-hang-time-in-untrained-athletes/ and https://life.spartan.com/post/dead-hangs-build-grip-strength
+- Hip strengthening for ITBS, pilot RCT: https://link.springer.com/doi/10.1186/s13018-020-01713-7
+- ITBS treatment evidence review: https://pubmed.ncbi.nlm.nih.gov/19706004/
+- ITBS systematic review, 2024: https://pubmed.ncbi.nlm.nih.gov/39247485/
+- Pancake active strength and adductors: https://www.gymnasticbodies.com/?p=77810
+- Pancake compression and good mornings: https://marketplace.trainheroic.com/workout-plan/program/cui-program-1767256356
 
 ---
-
-## Notes
-
-- This program replaces the previous 100-day handstand plan, which has been archived (see `/archive/handstand-program/`) rather than deleted — nothing about handstand training is lost, it's just parked.
-- No day is off-limits from being adjusted. If a hold or rep target feels wrong for your body on a given day, scale it down and keep the movement pattern.

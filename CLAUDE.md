@@ -1,6 +1,6 @@
 # Movement App
 
-React + TypeScript + Vite PWA for a 100-day bodyweight mobility & strength program.
+React + TypeScript + Vite PWA for a 100-day program: pancake flexibility, dead hangs and pull-ups, hip/IT-band mobility and core. The same routine runs every day.
 
 ## Tech Stack
 - React 19, TypeScript, Tailwind CSS 3, Vite
@@ -12,7 +12,8 @@ React + TypeScript + Vite PWA for a 100-day bodyweight mobility & strength progr
 - `app/src/types/index.ts` — core types (`AppState`, `DayPlan`, etc.)
 - `app/src/components/shared/SettingsSheet.tsx` — settings modal
 - `app/src/App.tsx` — root component, wires everything together
-- `app/src/data/workoutData.ts` — generates the 100-day plan from a small set of reusable exercises (see `100_day_movement_plan.md` at the repo root for the design)
+- `app/src/data/workoutData.ts` — generates the 100-day plan: the same 13 exercises every day, with numbers ramped linearly from Day 1 to Day 100 via `ramp()`. No rest or milestone days. See `100_day_movement_plan.md` at the repo root.
+- `app/src/data/exerciseDescriptions.ts`, `demoVideos.ts` — keyed by exercise `name`; keep them in sync with workoutData
 
 ## Day Calculation
 `getCurrentTrainingDay(startDate, dayOffset)` in `useAppState.ts`:
@@ -36,4 +37,6 @@ React + TypeScript + Vite PWA for a 100-day bodyweight mobility & strength progr
 - **Current Day** — +/− buttons and number input to shift the current day
 
 ## Archived Program
-A previous 100-day handstand program lives at `/archive/handstand-program/` (plan doc + data files), parked but not deleted. It is not wired into the app.
+Previous programs are parked, not deleted, and are not wired into the app:
+- `/archive/handstand-program/`: the original 100-day handstand program
+- `/archive/movement-program-v1/`: the 7-day-rotation movement program with milestones (crow, wheel, pistol)

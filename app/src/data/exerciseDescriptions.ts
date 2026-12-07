@@ -3,39 +3,42 @@
  * One entry per canonical exercise name — keys match `name` in ExerciseItem exactly.
  */
 export const EXERCISE_DESCRIPTIONS: Record<string, string> = {
-  'Doorway pec stretch':
-    `Stand in a doorway, forearm braced against the frame at shoulder height, and step through until you feel a stretch across the chest and front of the shoulder. This directly counters the rounded-forward posture that hours of sitting and screens create.`,
+  'Standing good morning':
+    `Feet hip-width or wider, knees soft, hands behind your head. Hinge forward with a flat back until you feel your hamstrings, then stand back up — it loads the hamstrings at length, which is what the pancake needs.`,
 
-  '90/90 hip switch':
-    `Sit with your front leg bent 90° in front of you and your back leg bent 90° out to the side, then rotate through the middle to switch which leg is in front — no hands on the floor. This trains both internal and external hip rotation in one movement, the range most people are missing.`,
+  'Jefferson curl':
+    `Stand on a step or box and roll down one vertebra at a time, chin first, letting your hands reach past your toes, then roll back up the same way. Go slowly; add a light weight only after the first month, and never add it fast.`,
 
-  'Standing forward fold':
-    `Stand with feet hip-width apart and hinge at the hips, letting your torso hang toward the floor with soft knees. Let your neck fully relax and breathe into the backs of your legs — this is the simplest, most direct hamstring and low-back decompression drill there is.`,
+  'Butterfly pose':
+    `Sit with the soles of your feet together and heels pulled close, then fold forward from the hips with a long spine. Later on, rest your forearms or a backpack on your thighs to sink deeper — it opens the adductors for the pancake.`,
 
-  'Deep squat hold':
-    `Stand with feet just outside shoulder width, sink down until your hips are below your knees, and hold with your heels flat on the floor. If your heels lift, prop them on a thin book or wedge until your ankles open up. This single position trains hip, knee, and ankle mobility simultaneously and is worth treating as a resting position, not just an exercise.`,
+  'Cossack squat':
+    `From a very wide stance, shift your weight onto one leg and sit down into it while the other leg stays straight, toes pointing up. Shift across to the other side. Hold something for balance at first — this builds strength deep in the adductor range.`,
 
-  'Push-ups':
-    `Hands under shoulders, body in a straight line from head to heels, lower your chest to the floor and press back up. The straightforward measure of pressing strength — the only variable that should change over the program is how many you do.`,
-
-  'Pull-ups':
-    `Hang from the bar with an overhand grip slightly wider than shoulders, pull your chin over the bar leading with your chest, then lower with control back to a full hang. The clearest measure of back and grip strength — progress here is just more reps over more sets.`,
+  'Standing straddle':
+    `Feet very wide, toes forward, fold from the hips with a flat back and let your hands, then elbows, then head reach toward the floor. Widen your stance a little every couple of weeks — this is the standing version of the pancake.`,
 
   'Dead hang':
-    `Hang from the bar with a relaxed grip, arms fully extended. Let your shoulder blades relax down first, then actively pull them down and back for the last few seconds of each set. Builds grip endurance and decompresses the shoulders and spine — the foundation everything pull-related is built on.`,
+    `Hang from the bar with a relaxed grip, arms fully extended. Let your shoulder blades relax down first, then actively pull them down for the last few seconds. Builds grip endurance and decompresses the shoulders and spine. Chalk helps once you're past 90 seconds.`,
 
-  'Pistol squat':
-    `A single-leg squat: one leg extends straight out in front, arms reach forward for counterbalance, and you lower until your hip is below your knee before standing back up. Early on this slot is a plain bodyweight squat or a doorframe-assisted single-leg squat — full range, ankle mobility, and balance all have to come together before the unassisted version is possible.`,
+  'Pull-ups':
+    `Hang from the bar with an overhand grip slightly wider than shoulders, pull your chin over the bar leading with your chest, then lower with control to a full hang. Always stop two reps short of failure — that's what lets you train them every day.`,
 
-  'Bridge pose (wheel)':
-    `Lying on your back, plant your hands by your ears with fingers pointing toward your shoulders and your feet flat near your hips, then press through both hands and feet to lift into a full arch. Early on this slot is a glute bridge — hips only, hands stay on the floor. Wheel pose is the single best counter to a lifetime of sitting rounded forward.`,
+  'Push-ups':
+    `Hands under shoulders, body in a straight line from head to heels, lower your chest to the floor and press back up. Stop two reps short of failure so tomorrow's set is just as good.`,
 
-  'Crow pose':
-    `Squat down, place your hands flat on the floor shoulder-width apart, rest your knees on the backs of your upper arms, and shift your weight forward off your feet until they lift. Builds the arm and core compression strength behind almost every arm balance, and it's one of the more impressive-looking moves you can learn in your living room.`,
+  'Couch stretch':
+    `Kneel with one knee against a wall or couch, shin running up it, and the other foot planted in front. Squeeze the glute of the back leg and keep your torso upright — it opens the hip flexors and quads that sitting shortens and that pull on the knee.`,
 
-  'Straddle stretch':
-    `Sit with legs spread wide, spine tall, and hinge forward from the hips — not the low back — reaching toward the floor between your legs. Targets the inner thighs and hamstrings together, the combination behind a flat straddle or pancake stretch.`,
+  'Pigeon stretch':
+    `Front shin across your body, back leg straight behind you, and sink your hips toward the floor (or lie on your back and cross one ankle over the opposite knee for a figure-4). Targets the glutes and the TFL — the muscles that tension the IT band.`,
 
-  'Standing split':
-    `From a standing forward fold, shift weight onto one leg and lift the other straight up behind you as high as balance allows, hands on the floor or on blocks for support. Combines hamstring flexibility with single-leg balance and control — a genuine yoga-class party trick.`,
+  'Deep squat hold':
+    `Feet just outside shoulder width, sink until your hips are below your knees, heels flat. If your heels lift, prop them on something thin until your ankles open up. Trains hips, knees, and ankles at once — the best antidote to a desk chair.`,
+
+  'Hollow body hold':
+    `Lie on your back, press your low back into the floor, and lift your shoulders and straight legs a few inches off the ground, arms overhead. Bend your knees to make it easier — it builds the trunk strength behind pull-ups and the pancake fold.`,
+
+  'Side plank with leg raise':
+    `Prop yourself on one forearm with your body in a straight line, then lift your top leg and hold it up. It strengthens the glute medius on the side of the hip — the best-supported fix for IT-band knee pain.`,
 }

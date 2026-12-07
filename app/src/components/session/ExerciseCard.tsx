@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import type { ExerciseItem } from '../../types'
-import { DEMO_VIDEOS } from '../../data/demoVideos'
+import { demoEmbedUrl } from '../../data/demoVideos'
 import { EXERCISE_DESCRIPTIONS } from '../../data/exerciseDescriptions'
 
 type Props = {
@@ -50,7 +50,7 @@ export function ExerciseCard({ item, index, total, isLast, onDone, onSkip, onBac
   const audioCtxRef = useRef<AudioContext | null>(null)
 
   const totalSets = item.sets && item.timerSeconds ? item.sets : 1
-  const videoId = DEMO_VIDEOS[item.name]
+  const videoUrl = demoEmbedUrl(item.name)
   const description = EXERCISE_DESCRIPTIONS[item.name]
 
   // Reset state when exercise changes
@@ -230,7 +230,7 @@ export function ExerciseCard({ item, index, total, isLast, onDone, onSkip, onBac
         )}
 
         {/* Demo video */}
-        {videoId && (
+        {videoUrl && (
           <div className="mb-5">
             {!showVideo ? (
               <button
@@ -247,7 +247,7 @@ export function ExerciseCard({ item, index, total, isLast, onDone, onSkip, onBac
               <div className="rounded-2xl overflow-hidden bg-black">
                 <div className="aspect-video">
                   <iframe
-                    src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`}
+                    src={videoUrl}
                     title={`Demo: ${item.name}`}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen

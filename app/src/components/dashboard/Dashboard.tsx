@@ -17,9 +17,9 @@ const nextMilestone = (currentDay: number) => {
 }
 
 const phaseLabels: Record<number, string> = {
-  1: 'Open & Activate',
-  2: 'Build Strength',
-  3: 'Integrate & Flow',
+  1: 'Learn the Positions',
+  2: 'Build Depth',
+  3: 'Own It',
 }
 
 export function Dashboard({ currentDay, currentDayPlan, currentDayProgress, completedDays, hasStarted, onStart, onBeginSession }: Props) {
@@ -37,7 +37,7 @@ export function Dashboard({ currentDay, currentDayPlan, currentDayProgress, comp
            style={{ paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)' }}>
         <div className="text-6xl mb-6">🧘</div>
         <h1 className="text-3xl font-bold text-text mb-3 tracking-tight">Movement</h1>
-        <p className="text-subtle text-base mb-2 max-w-xs">100 days. Bodyweight only. Shoulders, hips, and legs — every day.</p>
+        <p className="text-subtle text-base mb-2 max-w-xs">100 days. One 15-minute routine every morning: pancake, hangs and pull-ups, hips, core.</p>
         <p className="text-subtle text-sm mb-10 max-w-xs">Start today and the app will track your daily training through Day 100.</p>
         <button
           onClick={onStart}
@@ -171,9 +171,9 @@ export function Dashboard({ currentDay, currentDayPlan, currentDayProgress, comp
       <div className="mx-5 mt-5 bg-surface rounded-2xl border border-border px-4 py-4">
         <p className="text-xs font-semibold uppercase tracking-widest text-subtle mb-3">Your Plan</p>
         {[
-          { phase: 1, label: 'Open & Activate', days: '1–33', desc: 'Daily shoulder, hip & leg mobility; deep squat and dead hang baseline' },
-          { phase: 2, label: 'Build Strength Through Range', days: '34–67', desc: 'Pistol squat and wheel pose progressions, longer holds' },
-          { phase: 3, label: 'Integrate & Flow', days: '68–100', desc: 'Full pull-ups, pistols, crow holds, wheel pose, standing splits' },
+          { phase: 1, label: 'Learn the Positions', days: '1–33', desc: 'Bodyweight Jefferson curls, hands-down straddle, 40s → ~85s hang' },
+          { phase: 2, label: 'Build Depth', days: '34–67', desc: 'Light weight on Jefferson curls, elbows-down straddle, 4th pull-up set from Day 50' },
+          { phase: 3, label: 'Own It', days: '68–100', desc: 'Head toward the floor in the straddle, 3:00 hang, 4 × 8 pull-ups' },
         ].map(p => (
           <div key={p.phase} className={`flex gap-3 py-2.5 border-b border-border/50 last:border-0 ${currentDayPlan.phase === p.phase ? '' : 'opacity-40'}`}>
             <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5 ${

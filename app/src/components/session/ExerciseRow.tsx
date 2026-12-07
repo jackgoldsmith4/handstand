@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import type { ExerciseItem } from '../../types'
-import { DEMO_VIDEOS } from '../../data/demoVideos'
+import { demoEmbedUrl } from '../../data/demoVideos'
 
 type Props = {
   item: ExerciseItem
@@ -24,7 +24,7 @@ export function ExerciseRow({ item, checked, onCheck }: Props) {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null)
 
   const totalSets = item.sets && item.timerSeconds ? item.sets : 1
-  const videoId = DEMO_VIDEOS[item.name]
+  const videoUrl = demoEmbedUrl(item.name)
 
   useEffect(() => {
     return () => { if (intervalRef.current) clearInterval(intervalRef.current) }
@@ -89,7 +89,7 @@ export function ExerciseRow({ item, checked, onCheck }: Props) {
             <p className={`text-base font-medium leading-snug ${checked ? 'line-through text-subtle' : 'text-text'}`}>
               {item.name}
             </p>
-            {videoId && (
+            {videoUrl && (
               <button
                 onClick={() => setShowVideo(v => !v)}
                 className={`flex-shrink-0 flex items-center gap-1 text-xs font-medium px-2 py-1 rounded-lg transition-colors ${
@@ -123,10 +123,10 @@ export function ExerciseRow({ item, checked, onCheck }: Props) {
           )}
 
           {/* Inline YouTube embed */}
-          {showVideo && videoId && (
+          {showVideo && videoUrl && (
             <div className="mt-3 rounded-xl overflow-hidden bg-black aspect-video">
               <iframe
-                src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`}
+                src={videoUrl}
                 title={`Demo: ${item.name}`}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
